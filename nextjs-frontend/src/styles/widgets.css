@@ -1,0 +1,64 @@
+@import "@reactedge/banner/styles.css";
+@import "@reactedge/usp/styles.css";
+@import "@reactedge/contactus/styles.css";
+
+.hero .re-banner-slide {
+  position: relative;
+  isolation: isolate;
+  background: var(--ink);
+  color: white;
+}
+.hero .re-banner-slide figure {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+.hero .re-banner-slide img {
+  height: 100%;
+  object-fit: cover;
+  padding: 0;
+}
+@media (max-width: 1050px) {
+  .hero .re-banner-slide img { object-position: 58% top; }
+}
+@media (max-width: 760px) {
+  .hero .re-banner-slide img { height: 73vw; object-position: 80% top; }
+}
+
+.split > div { min-width: 0; }
+#about .reactedge-usp {
+  --usp-bg: transparent;
+  --usp-color: var(--ink);
+  --usp-arrow-bg: var(--accent);
+  --usp-arrow-color: var(--ink);
+  margin-top: 24px;
+}
+#about .usp-item { padding-inline: 38px; text-align: center; }
+#about .usp-arrow { font-size: 24px; }
+
+#contact .contact {
+  margin: 28px auto 0;
+  max-width: 520px;
+  text-align: left;
+}
+#contact :is(input,textarea,select) {
+  color: var(--ink);
+  background: white;
+  appearance: auto;
+}
+#contact textarea { min-height: 120px; }
+#contact .contact__field { margin-bottom: 16px; }
+#contact button {
+  display: block;
+  margin: auto;
+  background: var(--accent);
+  border-radius: 100px;
+  color: var(--ink);
+  padding: 14px 34px;
+  font-weight: 700;
+}
+#contact button:disabled { opacity: .65; }
+#contact #contactus-turnstile { margin-top: 16px; }
+#contact.email-only [data-contact-submit],
+#contact.email-only .reactedge-contactus [role=alert],
+#contact.email-only noscript { display: none; }

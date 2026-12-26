@@ -1,0 +1,14 @@
+{
+  "label": "About me",
+  "title": "My approach to training",
+  "intro": "I work with people of all fitness levels, from first-time gym goers to experienced lifters looking for a fresh challenge.",
+  "approach": "We’ll start with what you want to do more easily, whether that’s climbing stairs or lifting a heavier weight. I’ll break each movement down, show you how to practise it and help you spot progress week by week.",
+  "data": {
+    "slides": [
+      { "text": "I’m an independent personal trainer based in Poole." },
+      { "text": "Get feedback on your technique with every set." },
+      { "text": "Train at a pace that suits you." }
+    ]
+  },
+  "settings": { "timer": 8000, "theme": "light" }
+}

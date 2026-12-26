@@ -1,0 +1,24 @@
+{
+  "label": "Contact",
+  "email": "hello@tidewaypt.co.uk",
+  "action": "Email me to book",
+  "subject": "Free consultation",
+  "body": "Hi, I’d like to arrange a free consultation.\n\nMy goals are ...\nI’m available ...\n\nThanks,\n",
+  "data": {
+    "title": "Book a free consultation",
+    "intro": "Tell me a little about your goals and when you’re free. I’ll reply by email to arrange a time for our introductory chat.",
+    "endpoint": "",
+    "categories": [
+      { "value": "one-to-one", "label": "One-to-one coaching" },
+      { "value": "group", "label": "Small group sessions" },
+      { "value": "online", "label": "Online training" },
+      { "value": "general", "label": "Free consultation" }
+    ],
+    "fields": [
+      { "name": "name", "label": "Your name", "required": true },
+      { "name": "email", "label": "Email address", "type": "email", "required": true },
+      { "name": "message", "label": "Your goals and availability", "type": "textarea", "required": true }
+    ]
+  },
+  "integration": { "requires": ["cloudflare"] }
+}

@@ -1,0 +1,14 @@
+{
+  "image": { "src": "/coast.webp", "alt": "" },
+  "settings": {
+    "mode": { "desktop": "static", "tablet": "static", "mobile": "static" },
+    "imageWidth": 1935,
+    "imageHeight": 812
+  },
+  "label": "Personal trainer in Poole",
+  "heading": "Build strength.",
+  "emphasis": "Gain confidence.",
+  "description": "One-to-one coaching, small group sessions and online training to help you feel stronger, fitter and more confident.",
+  "primary": { "label": "Book a free consultation", "href": "#contact" },
+  "secondary": { "label": "Explore services", "href": "#services" }
+}

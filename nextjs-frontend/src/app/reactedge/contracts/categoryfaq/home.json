@@ -1,0 +1,13 @@
+{
+  "data": {
+    "title": "Frequently asked questions",
+    "faqs": [
+      {"question":"Do I need to be fit before I start?","answer":"You can start at any fitness level. We’ll choose exercises you feel comfortable with and build up gradually."},
+      {"question":"What happens in the free consultation?","answer":"We’ll talk about your goals, previous experience and weekly routine. You can ask questions and decide which type of training feels right for you."},
+      {"question":"Where do sessions take place?","answer":"I run individual and small group sessions in Poole, Dorset. We’ll confirm the meeting point before you book. Online coaching is available wherever you live."},
+      {"question":"Do I need equipment for online training?","answer":"Tell me what space and equipment you have available. I can plan around a home setup or a fully equipped gym."},
+      {"question":"How much does coaching cost?","answer":"The introductory consultation is free. Fees depend on the type of coaching and how often you train. Email me for current prices and availability."}
+    ]
+  },
+  "settings": { "colour": "var(--primary)" }
+}
